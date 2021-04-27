@@ -199,3 +199,23 @@ if (isSessionValid) {
   // ...
 }
 ```
+# Nested Closures
+Use closures, but don't nest them. Otherwise your code will become
+a mess
+_Right_
+```
+setTimeout(function() {
+ client.connect(afterConnect);
+}, 1000);
+function afterConnect() {
+ console.log('winning');
+}
+```
+_Wrong_
+```
+setTimeout(function() {
+ client.connect(function() {
+ console.log('losing');
+ });
+}, 1000);
+```
