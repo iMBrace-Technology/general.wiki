@@ -1,1 +1,1 @@
-Welcome to the general wiki!
+#Use single quotes
