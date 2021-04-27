@@ -48,6 +48,50 @@ else
     console.log(‘not good’);
 }
 ```
+# Declare one variable per var statement
+_Right_
+```
+var keys = [‘foo’, ‘bar’];
+var values = [23, 42];
+var object = {};
+```
+_Wrong_
+```
+var keys = [‘foo’, ‘bar’],
+values = [23, 42],
+object = {},
+key;
+```
+# Use lowerCamelCase for variables, properties and function names
+_Right_
+```
+var adminUser = db.query(‘SELECT * FROM users …’);
+
+```
+_Wrong_
+```
+var admin_user = db.query(‘SELECT * FROM users …’);
+
+```
+# Use UpperCamelCase for class names
+_Right_
+```
+function BankAccount() {
+}
+```
+_Wrong_
+```
+function bank_Account() {
+}
+```
+# Use lowerCamelCase for variables, properties and function names
+_Right_
+```
+
+```
+_Wrong_
+```
+```
 
 
 
