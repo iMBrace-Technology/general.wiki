@@ -122,6 +122,7 @@ var b = {"good": 'code'
 ```
 # Use descriptive conditions
 Any non-trivial conditions should be assigned to a descriptively named variable or function:
+
 _Right_
 ```
 var isValidPassword = password.length >= 4 && /^(?=.*\d).{4,}$/.test(password);
