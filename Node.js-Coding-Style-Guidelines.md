@@ -84,6 +84,21 @@ _Wrong_
 function bank_Account() {
 }
 ```
+# Use UPPERCASE for Constants
+_Right_
+```
+var SECOND = 1 * 1000;
+function File() {
+}
+File.FULL_PERMISSIONS = 0777;
+```
+_Wrong_
+```
+const SECOND = 1 * 1000;
+function File() {
+}
+File.fullPermissions = 0777;
+```
 # Use lowerCamelCase for variables, properties and function names
 _Right_
 ```
@@ -92,6 +107,3 @@ _Right_
 _Wrong_
 ```
 ```
-
-
-
