@@ -202,6 +202,7 @@ if (isSessionValid) {
 # Nested Closures
 Use closures, but don't nest them. Otherwise your code will become
 a mess
+
 _Right_
 ```
 setTimeout(function() {
